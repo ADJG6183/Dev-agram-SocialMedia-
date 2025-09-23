@@ -51,13 +51,7 @@ npm install
 npm run install-client
 ```
 
-4. Set up environment variables:
-   - Copy `.env` file and update the values:
-   ```env
-   PORT=5000
-   MONGODB_URI=mongodb://localhost:27017/socialmedia
-   JWT_SECRET=your_jwt_secret_key_here_change_this_in_production
-   ```
+4. Set up environment variables
 
 5. Start MongoDB (if running locally):
 ```bash
