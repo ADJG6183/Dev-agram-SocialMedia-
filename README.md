@@ -37,7 +37,7 @@ A simple social media application built with React frontend and Express.js backe
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone <(https://github.com/ADJG6183/Dev-agram-SocialMedia-)>
 cd social-media-app
 ```
 
